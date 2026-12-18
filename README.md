@@ -1,0 +1,2 @@
+# sneezycat-privacy
+Privacy Policy
